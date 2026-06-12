@@ -1,0 +1,25 @@
+# MATLAB
+*.asv
+*.mex*
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# Data
+*.tmp
+predictions.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Files not to upload
+Matlab project report-1-29.pdf
+Matlab project report.docx
+research paper breast cancer FINAL (1).pdf
+*.pptx
